@@ -20,14 +20,8 @@ void setup() {
 
 void loop() {
   long irValue = sensor.getIR();
+  Serial.println(irValue);
 
-  if (irValue > 50000) {
-    Serial.print("IR: ");
-    Serial.println(irValue);
-  } else {
-    Serial.println("No finger detected");
-  }
-  
-  delay(100);
+  delay(100); // Sampling at 50Hz
 }
 
